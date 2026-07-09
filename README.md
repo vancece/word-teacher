@@ -53,7 +53,7 @@ AI 对话
 ![对话](docs/images/adminAnalyze.png)
 
 有趣的单词游戏
-![对话](docs/images/playground.png)
+![对话](docs/images/playground.jpg)
 
 保卫城堡
 ![对话](docs/images/protectCastle.png)

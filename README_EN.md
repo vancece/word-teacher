@@ -14,7 +14,7 @@ An AI-powered English speaking practice application. Through **scenario-based AI
 ![Scoring](docs/images/exam.png)
 ![User Profile](docs/images/user.png)
 ![Admin Dashboard](docs/images/admin.png)
-![对话](docs/images/playground.png)
+![对话](docs/images/playground.jpg)
 ![对话](docs/images/protectCastle.png)
 ![对话](docs/images/deliciousFoodCar.png)
 ![对话](docs/images/magicMatch.png)
