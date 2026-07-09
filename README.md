@@ -11,25 +11,25 @@ Practice English speaking with **AI conversations + read-aloud + word games + sp
 ## 📸 产品截图
 
 学生登录
-![登录](docs/images/login.png)
+![登录](docs/images/login.jpg)
 
 场景选择
-![场景](docs/images/scenes.png)
+![场景](docs/images/scenes.jpg)
 
 AI 对话
-![对话](docs/images/dialogue.png)
+![对话](docs/images/dialogue.jpg)
 
 跟读练习
 ![对话](docs/images/readAndAloud.png)
 
 评分反馈
-![对话](docs/images/exam.png)
+![对话](docs/images/exam.jpg)
 
 钉钉反馈通知
-![对话](docs/images/dingding.png)
+![对话](docs/images/dingding.jpg)
 
 学生个人主页
-![对话](docs/images/user.png)
+![对话](docs/images/user.jpg)
 
 管理后台
 ![对话](docs/images/admin.png)
@@ -56,16 +56,16 @@ AI 对话
 ![对话](docs/images/playground.jpg)
 
 保卫城堡
-![对话](docs/images/protectCastle.png)
+![对话](docs/images/protectCastle.jpg)
 
 美食餐车
-![对话](docs/images/deliciousFoodCar.png)
+![对话](docs/images/deliciousFoodCar.jpg)
 
 魔法配对
-![对话](docs/images/magicMatch.png)
+![对话](docs/images/magicMatch.jpg)
 
 钉钉游戏通知
-![对话](docs/images/dingdingGameNotification.png)
+![对话](docs/images/dingdingGameNotification.jpg)
 
 ---
 

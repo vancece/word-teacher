@@ -6,19 +6,19 @@ An AI-powered English speaking practice application. Through **scenario-based AI
 
 ## 📸 Screenshots
 
-![Login](docs/images/login.png)
-![Notification](docs/images/dingding.png)
-![Scenes](docs/images/scenes.png)
-![Dialogue](docs/images/dialogue.png)
+![Login](docs/images/login.jpg)
+![Notification](docs/images/dingding.jpg)
+![Scenes](docs/images/scenes.jpg)
+![Dialogue](docs/images/dialogue.jpg)
 ![Read Aloud](docs/images/readAndAloud.png)
-![Scoring](docs/images/exam.png)
-![User Profile](docs/images/user.png)
+![Scoring](docs/images/exam.jpg)
+![User Profile](docs/images/user.jpg)
 ![Admin Dashboard](docs/images/admin.png)
 ![对话](docs/images/playground.jpg)
-![对话](docs/images/protectCastle.png)
-![对话](docs/images/deliciousFoodCar.png)
-![对话](docs/images/magicMatch.png)
-![对话](docs/images/dingdingGameNotification.png)
+![对话](docs/images/protectCastle.jpg)
+![对话](docs/images/deliciousFoodCar.jpg)
+![对话](docs/images/magicMatch.jpg)
+![对话](docs/images/dingdingGameNotification.jpg)
 
 ---
 
