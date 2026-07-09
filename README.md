@@ -20,7 +20,7 @@ AI 对话
 ![对话](docs/images/dialogue.jpg)
 
 跟读练习
-![对话](docs/images/readAndAloud.png)
+![对话](docs/images/readAndAloud.jpg)
 
 评分反馈
 ![对话](docs/images/exam.jpg)
@@ -32,25 +32,25 @@ AI 对话
 ![对话](docs/images/user.jpg)
 
 管理后台
-![对话](docs/images/admin.png)
+![对话](docs/images/admin.jpg)
 
 管理场景
-![对话](docs/images/adminScene.png)
+![对话](docs/images/adminScene.jpg)
 
 管理班级
-![对话](docs/images/adminClassroom.png)
+![对话](docs/images/adminClassroom.jpg)
 
 管理教师
-![对话](docs/images/adminTeacher.png)
+![对话](docs/images/adminTeacher.jpg)
 
 管理学生进度
-![对话](docs/images/adminProgress.png)
+![对话](docs/images/adminProgress.jpg)
 
 查看学生记录
-![对话](docs/images/adminRecords.png)
+![对话](docs/images/adminRecords.jpg)
 
 学生进度分析
-![对话](docs/images/adminAnalyze.png)
+![对话](docs/images/adminAnalyze.jpg)
 
 有趣的单词游戏
 ![对话](docs/images/playground.jpg)
