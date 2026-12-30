@@ -5,8 +5,8 @@ FROM node:20-alpine AS builder
 
 WORKDIR /app
 
-# 安装 pnpm
-RUN npm install -g pnpm
+# 安装 pnpm（固定版本，与根目录 package.json 的 packageManager 一致）
+RUN npm install -g pnpm@10.11.0
 
 # 先复制依赖文件（利用 Docker 层缓存，依赖不变就不重装）
 COPY agent/package.json ./

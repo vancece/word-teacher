@@ -12,15 +12,16 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     python3 make g++ \
     && rm -rf /var/lib/apt/lists/*
 
-# 安装 pnpm
-RUN npm install -g pnpm
+# 安装 pnpm（固定版本，与根目录 package.json 的 packageManager 一致）
+RUN npm install -g pnpm@10.11.0
 
-# 复制依赖文件
-COPY backend/package.json backend/pnpm-lock.yaml* ./
+# 复制依赖文件（lockfile 在 monorepo 根目录）
+COPY backend/package.json ./
+COPY pnpm-lock.yaml ./
 COPY backend/prisma ./prisma/
 
-# 安装依赖
-RUN pnpm install --frozen-lockfile || pnpm install
+# 安装依赖（镜像内只有单个子包，用 --no-frozen-lockfile 兼容根 lockfile）
+RUN pnpm install --no-frozen-lockfile
 
 # 复制源码
 COPY backend/src ./src/
